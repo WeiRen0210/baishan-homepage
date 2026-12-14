@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白山 · baishan.cv</title>
+<meta name="description" content="白山的个人网站与博客">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+         min-height:100svh; display:flex; flex-direction:column; }
+  main { flex:1; width:min(720px, 90vw); margin:0 auto; padding:18vh 0 8vh; }
+  .domain { letter-spacing:.18em; font-size:.8rem; opacity:.55; text-transform:uppercase; }
+  h1 { font-size:clamp(2.6rem, 8vw, 4.5rem); margin:.2em 0 .3em; font-weight:700; }
+  p.lead { font-size:1.15rem; line-height:1.8; opacity:.8; }
+  section { margin-top:3.5rem; }
+  h2 { font-size:1rem; letter-spacing:.12em; opacity:.6; font-weight:600; }
+  .post { padding:1rem 0; border-top:1px solid color-mix(in srgb, currentColor 15%, transparent); }
+  .post time { font-size:.85rem; opacity:.55; }
+  .post h3 { margin:.3rem 0; font-size:1.15rem; }
+  footer { width:min(720px, 90vw); margin:0 auto; padding:2rem 0 2.5rem;
+           font-size:.85rem; opacity:.6; display:flex; gap:1.2rem; flex-wrap:wrap; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="domain">baishan.cv</div>
+  <h1>白山</h1>
+  <p class="lead">个人网站与博客，正在建设中。<br>这里会记录折腾服务器、工具和日常的一些东西。</p>
+
+  <section>
+    <h2>文章</h2>
+    <article class="post">
+      <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+      <h3><a href="/ncmm-upgrade.html">给 ncmm 升了一次级</a></h3>
+    </article>
+    <article class="post">
+      <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+      <h3><a href="/two-servers.html">两台服务器，各干各的</a></h3>
+    </article>
+    <article class="post">
+      <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+      <h3><a href="/first-post.html">网站先开起来</a></h3>
+    </article>
+  </section>
+</main>
+<footer>
+  <span>© <span id="year"></span> 白山</span>
+  <!-- Simafri 开通后：按其邮件要求在此处放两个署名链接（含 Hosted by Simafri），并长期保留 -->
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

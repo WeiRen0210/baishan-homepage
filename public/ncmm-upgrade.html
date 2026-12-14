@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给 ncmm 升了一次级 · 白山</title>
+<meta name="description" content="白山 · 给 ncmm 升了一次级">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  main { width:min(720px, 90vw); margin:0 auto; padding:12vh 0 8vh; }
+  .domain { letter-spacing:.18em; font-size:.8rem; opacity:.55; text-transform:uppercase; }
+  h1 { font-size:clamp(2rem, 6vw, 3.2rem); margin:.3em 0 .2em; line-height:1.25; }
+  time { font-size:.9rem; opacity:.55; }
+  article { margin-top:2.5rem; font-size:1.08rem; line-height:1.9; }
+  article p { margin:1.1em 0; }
+  footer { width:min(720px, 90vw); margin:0 auto; padding:2rem 0 2.5rem;
+           font-size:.85rem; opacity:.6; display:flex; gap:1.2rem; flex-wrap:wrap; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="domain"><a href="/">baishan.cv</a></div>
+  <h1>给 ncmm 升了一次级</h1>
+  <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+  <article>
+    <p>今天把通知工具 ncmm 从 v1.2.12 升到了 v1.3.0。</p>
+    <p>升级本身不复杂：拉新镜像、重建容器、看 WebUI 是否正常。真正值得记的是升级前的习惯——先确认数据目录挂载没变，升级后第一时间看日志里插件有没有正常加载，再从外网访问一遍确认不是只在本机能打开。</p>
+    <p>这类长期挂机的服务，怕的不是版本旧，而是升完没人验证。这次配置和数据都没动，升级前程序还自动备份了配置文件。以后每次升级都按这个顺序来：备份确认、重建、看日志、外网验证。</p>
+  </article>
+</main>
+<footer>
+  <span>© <span id="year"></span> 白山</span>
+  <!-- Simafri 开通后：按其邮件要求在此处放两个署名链接（含 Hosted by Simafri），并长期保留 -->
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

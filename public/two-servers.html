@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两台服务器，各干各的 · 白山</title>
+<meta name="description" content="白山 · 两台服务器，各干各的">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  main { width:min(720px, 90vw); margin:0 auto; padding:12vh 0 8vh; }
+  .domain { letter-spacing:.18em; font-size:.8rem; opacity:.55; text-transform:uppercase; }
+  h1 { font-size:clamp(2rem, 6vw, 3.2rem); margin:.3em 0 .2em; line-height:1.25; }
+  time { font-size:.9rem; opacity:.55; }
+  article { margin-top:2.5rem; font-size:1.08rem; line-height:1.9; }
+  article p { margin:1.1em 0; }
+  footer { width:min(720px, 90vw); margin:0 auto; padding:2rem 0 2.5rem;
+           font-size:.85rem; opacity:.6; display:flex; gap:1.2rem; flex-wrap:wrap; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="domain"><a href="/">baishan.cv</a></div>
+  <h1>两台服务器，各干各的</h1>
+  <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+  <article>
+    <p>手里现在有两台服务器，分工慢慢清楚了。</p>
+    <p>一台在国内，跑需要长期挂着的服务：几个 Docker 容器、一个监控面板。它的好处是离得近、延迟低，坏处是下载大文件慢得离谱，装东西经常要绕路。</p>
+    <p>另一台在国外，配置低得多，只有 1 核 1G。以前它什么都跑，挤得慌；把服务迁走之后，它清静了，现在装了建站面板，专门放这个网站。</p>
+    <p>这次折腾最大的教训是：小机器别贪多。一台机器只干一类事，出问题时也好排查。网站先在这台小机器上跑着，够用；等内容多起来，再考虑搬家。</p>
+  </article>
+</main>
+<footer>
+  <span>© <span id="year"></span> 白山</span>
+  <!-- Simafri 开通后：按其邮件要求在此处放两个署名链接（含 Hosted by Simafri），并长期保留 -->
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
